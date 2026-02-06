@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "881207081817",
+    "firebase_url": "https://sptc-project.firebaseio.com",
+    "project_id": "sptc-project",
+    "storage_bucket": "sptc-project.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:881207081817:android:7592d70a880525c688ea48",
+        "android_client_info": {
+          "package_name": "com.example.mysptcapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAI7YSLCzpJGt-zoehGBSSfI-lyYXgXU0A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:881207081817:android:399e2624975c6a3888ea48",
+        "android_client_info": {
+          "package_name": "com.luiza.sptclaw"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAI7YSLCzpJGt-zoehGBSSfI-lyYXgXU0A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
