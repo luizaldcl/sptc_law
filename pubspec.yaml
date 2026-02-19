@@ -24,11 +24,11 @@ dependencies:
   flutter:
     sdk: flutter
   flutter_launcher_icons: ^0.14.4
-  flutter_native_splash: ^2.4.0
+  #flutter_native_splash: ^2.4.0
   # Firebase
-  firebase_core: ^2.24.2
-  cloud_firestore: ^4.13.6
-  firebase_storage: ^11.6.0
+  firebase_core: ^3.8.1
+  cloud_firestore: ^5.5.2
+  firebase_storage: ^12.3.6
 
   # Network
   http: ^1.2.0

@@ -97,6 +97,27 @@
       document.body.style.background = "transparent";
     }
   </script>
+
+    <script>
+        // Force remove splash screen after 2 seconds
+        window.addEventListener('load', function() {
+          setTimeout(function() {
+            var loading = document.querySelector('#loading');
+            if (loading) {
+              loading.style.display = 'none';
+            }
+            var splash = document.querySelector('.splash');
+            if (splash) {
+              splash.remove();
+            }
+            // Remove qualquer overlay de loading
+            document.querySelectorAll('[id*="loading"], [class*="splash"]').forEach(function(el) {
+              el.remove();
+            });
+          }, 2000);
+        });
+    </script>
+
 </head>
 <body>
   <picture id="splash">
@@ -104,8 +125,37 @@
       <source srcset="splash/img/dark-1x.png 1x, splash/img/dark-2x.png 2x, splash/img/dark-3x.png 3x, splash/img/dark-4x.png 4x" media="(prefers-color-scheme: dark)">
       <img class="center" aria-hidden="true" src="splash/img/light-1x.png" alt="">
   </picture>
-  
-  <script src="flutter_bootstrap.js" async=""></script>
 
+  <!-- Firebase Configuration -->
+  <script src="https://www.gstatic.com/firebasejs/10.7.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.7.0/firebase-firestore-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.7.0/firebase-storage-compat.js"></script>
+
+  <script>
+      const firebaseConfig = {
+        apiKey: "AIzaSyCjbH7ZrZ4PKLS_bxlLaTYYICBhKd3z9tI",
+        authDomain: "sptc-project.firebaseapp.com",
+        databaseURL: "https://sptc-project.firebaseio.com",
+        projectId: "sptc-project",
+        storageBucket: "sptc-project.appspot.com",
+        messagingSenderId: "881207081817",
+        appId: "1:881207081817:web:56e815d2eb0cb88b88ea48"
+      };
+
+      firebase.initializeApp(firebaseConfig);
+  </script>
+
+  <script>
+      // Desabilita service worker
+      if ('serviceWorker' in navigator) {
+        navigator.serviceWorker.getRegistrations().then(function(registrations) {
+          for(let registration of registrations) {
+            registration.unregister();
+          }
+        });
+      }
+  </script>
+
+  <script src="flutter_bootstrap.js" async></script>
 
 </body></html>
