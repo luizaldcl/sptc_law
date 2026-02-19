@@ -7,6 +7,7 @@ build/
 # Android
 android/.gradle/
 android/local.properties
+android/app/google-services.json
 
 # iOS
 ios/Pods/
@@ -14,6 +15,7 @@ ios/.symlinks/
 ios/Flutter/Flutter.framework
 ios/Flutter/Flutter.podspec
 ios/Flutter/Generated.xcconfig
+ios/Runner/GoogleService-Info.plist
 
 # IDE
 .idea/
@@ -23,3 +25,20 @@ ios/Flutter/Generated.xcconfig
 .DS_Store
 Thumbs.db
 
+# Firebase - NUNCA COMMITAR
+**/google-services.json
+**/GoogleService-Info.plist
+serviceAccountKey*.json
+firebase-adminsdk*.json
+
+# Chaves e Secrets
+*.keystore
+*.jks
+key.properties
+
+# Scripts Python locais
+export_resolucoes.py
+migrar_para_nova_estrutura.py
+converter_datas_timestamp.py
+adicionar_categorias.py
+*.xlsx
